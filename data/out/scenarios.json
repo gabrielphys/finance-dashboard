@@ -1,1 +1,1 @@
-[{"scenario": "Prudente", "mu": 0.04, "sigma": 0.1485, "note": "Rendimento atteso 4%/anno"}, {"scenario": "Base", "mu": 0.065, "sigma": 0.1747, "note": "Rendimento atteso 6,5%/anno"}, {"scenario": "Ottimista", "mu": 0.09, "sigma": 0.1922, "note": "Rendimento atteso 9%/anno"}]
+[{"scenario": "Prudente", "mu": 0.04, "sigma": 0.1479, "note": "Rendimento atteso 4%/anno"}, {"scenario": "Base", "mu": 0.065, "sigma": 0.174, "note": "Rendimento atteso 6,5%/anno"}, {"scenario": "Ottimista", "mu": 0.09, "sigma": 0.1914, "note": "Rendimento atteso 9%/anno"}]
